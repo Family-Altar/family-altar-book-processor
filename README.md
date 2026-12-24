@@ -1,3 +1,5 @@
+! Moved into private content repo. This repo is Archived.
+
 family-altar-book-processor
 
 Python project for processing and structuring Family Altar books into chapters/sections.
